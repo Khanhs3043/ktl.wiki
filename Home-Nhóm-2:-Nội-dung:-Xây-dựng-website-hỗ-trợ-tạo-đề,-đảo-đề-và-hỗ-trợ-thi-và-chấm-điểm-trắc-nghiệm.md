@@ -17,10 +17,23 @@ Why? What? How ?
 5. Chuẩn hóa CSDL, 3NF
 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
 
-#Web Developments:
+# Web Developments:
 1. Technologise
 Font-end:
 Back-end:
 Database:
 2. Chức năng chính:
+2.1 What? Why? How?
++ Tải file
++ Hiển thị file
++ Registration
++ CURD môn học và tài liệu
++ Satistics
 
+# Web Deployment:
++ Deploy web on Heroku
++ Link(URL) project on Heroku
+Note: Nộp bài tập lớn:
++ Báo cáo(Report, deployment link)
++ Slides
++ Source codes (before deployment)
