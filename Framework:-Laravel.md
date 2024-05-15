@@ -1,0 +1,34 @@
+# LARAVEL
+### Laravel là một framework PHP mã nguồn mở, hoạt động dựa trên kiến trúc MVC, trong đó:
+### Controller:
+Xử lý logic ứng dụng, nhận yêu cầu từ Router và trả về phản hồi (thường là view hoặc JSON). Các controller được đặt trong app/Http/Controllers.
+### Model:
+Định nghĩa cấu trúc dữ liệu và cách tương tác với cơ sở dữ liệu. Các model được đặt trong thư mục app/Models.
+### View:
+Hiển thị dữ liệu cho người dùng, thường được viết bằng Blade template và đặt trong thư mục resources/views.
+## Cấu Trúc Của Một Project Laravel
+**app/:** Chứa mã nguồn ứng dụng, bao gồm các thành phần MVC:
+
+    Http/: các controller, middleware, và các lớp request
+
+    Models/: Chứa các lớp model tương tác với cơ sở dữ liệu
+
+    Providers/: Chứa các service provider, giúp khởi tạo các dịch vụ và ràng buộc vào container
+
+**bootstrap/:** Chứa file app.php khởi tạo ứng dụng
+
+**config/:** Chứa các file cấu hình của ứng dụng
+
+**database/:** Chứa các file migration, factory và seeders
+
+**public/:** Chứa file index.php, là điểm vào của ứng dụng, và các tài nguyên công cộng như hình ảnh, CSS, JavaScript
+
+**resources/:** Chứa các tài nguyên như view Blade, file ngôn ngữ, và tài nguyên tĩnh (CSS, JS)
+
+**routes/:** Chứa các file định tuyến web (web.php), API (api.php), console (console.php), và kênh (channels.php)
+
+**storage/:** Chứa các file lưu trữ, bao gồm logs, cache, và file đã upload
+
+**tests/:** Chứa các file kiểm thử
+
+**vendor/:** Chứa các gói thư viện của Composer
