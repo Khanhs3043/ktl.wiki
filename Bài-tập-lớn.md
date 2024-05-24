@@ -1,5 +1,3 @@
-Nhóm 2
-Nội dung: Xây dựng website hỗ trợ tạo đề, đảo đề và hỗ trợ thi, chấm điểm trắc nghiệm.
 # Introtruction:
 Who,What,How
 
