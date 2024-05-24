@@ -37,7 +37,7 @@ Hiển thị dữ liệu cho người dùng, thường được viết bằng Bl
 Blade là công cụ template giúp tạo các giao diện động dễ dàng, cho phép sử dụng các cấu trúc điều kiện, vòng lặp, và include các template khác một cách đơn giản.
 
 ## **Artisan CLI**
-Artisan CLI là một công cụ dòng lệnh tích hợp sẵn trong Laravel, giúp quản lý và phát triển ứng dụng dễ dàng hơn. Artisan hỗ trợ các tác vụ từ quản lý cơ sở dữ liệu, tạo và quản lý các thành phần của ứng dụng, đến quản lý cache, hàng đợi, và nhiều hơn nữa.
+Artisan CLI là một công cụ dòng lệnh tích hợp sẵn trong Laravel, giúp quản lý và phát triển ứng dụng dễ dàng hơn. Artisan hỗ trợ các tác vụ từ quản lý cơ sở dữ liệu, tạo và quản lý các thành phần của ứng dụng, đến quản lý cache, hàng đợi, và nhiều hơn nữa
 
 ## **Eloquent ORM**
 Eloquent là hệ thống ORM của Laravel, giúp làm việc với cơ sở dữ liệu dễ dàng bằng cách ánh xạ các bảng cơ sở dữ liệu thành các lớp PHP.
