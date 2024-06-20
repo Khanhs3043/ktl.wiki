@@ -1,5 +1,5 @@
 # API Documentation
-Base URL: https://supreme-system-jjrxpxjw4p793qxvw-8001.app.github.dev/api
+Base URL: https://supreme-system-jjrxpxjw4p793qxvw-8001.app.github.dev/api/
 
 ## Authentication
 ### Register: Create a new user account.
